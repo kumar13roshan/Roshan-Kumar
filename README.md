@@ -1,48 +1,15 @@
-# 👋 Hi, I'm Roshan Kumar
+# 💫 About Me:
+# 👋 Hi, I'm Roshan Kumar<br><br>🚀 **Full Stack Developer | BE CSE Student**<br>💻 Passionate about building real-world applications & scalable backend systems<br>📍 Chandigarh, India<br><br>---<br><br>## 👨‍💻 Programming Languages<br><br>* Java<br>* JavaScript<br>* C<br>* C++<br><br>---<br><br>## 🛠 Tech Stack & Tools<br><br>⚡ Frontend: React, React Native, HTML, CSS<br>⚡ Backend: Node.js, FastAPI<br>⚡ Database: MySQL, MongoDB<br>⚡ Tools: Git, GitHub, VS Code, Postman<br><br>---<br><br>## 🔥 Featured Projects<br><br>### 🎬 QuickShow — Online Movie Ticket Booking Application<br><br>* Full stack movie ticket booking platform<br>* Seat selection, show listing, booking system<br>* Modern responsive UI<br><br>### 📦 PrimePicks — Shop Management App<br><br>* Purchase, Sale, Transaction & Stock management<br>* Real-time stock updates<br>* Built using React Native + Node.js + MySQL<br><br><br>## 🌐 Connect With Me<br><br>🔗 LinkedIn: https://www.linkedin.com/in/roshan-kumar-0158502b6/<br><br>---<br><br>⭐ *Always learning, always building. Open to collaborations and exciting projects!*
 
-🚀 **Full Stack Developer | BE CSE Student**
-💻 Passionate about building real-world applications & scalable backend systems
-📍 Chandigarh, India
 
----
-
-## 👨‍💻 Programming Languages
-
-* Java
-* JavaScript
-* C
-* C++
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=Roshan Kumar&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=Roshan Kumar&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Roshan Kumar&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
+[![](https://visitcount.itsvg.in/api?id=Roshan Kumar&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 🛠 Tech Stack & Tools
-
-⚡ Frontend: React, React Native, HTML, CSS
-⚡ Backend: Node.js, FastAPI
-⚡ Database: MySQL, MongoDB
-⚡ Tools: Git, GitHub, VS Code, Postman
-
----
-
-## 🔥 Featured Projects
-
-### 🎬 QuickShow — Online Movie Ticket Booking Application
-
-* Full stack movie ticket booking platform
-* Seat selection, show listing, booking system
-* Modern responsive UI
-
-### 📦 PrimePicks — Shop Management App
-
-* Purchase, Sale, Transaction & Stock management
-* Real-time stock updates
-* Built using React Native + Node.js + MySQL
-
-
-## 🌐 Connect With Me
-
-🔗 LinkedIn: https://www.linkedin.com/in/roshan-kumar-0158502b6/
-
----
-
-⭐ *Always learning, always building. Open to collaborations and exciting projects!*
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
